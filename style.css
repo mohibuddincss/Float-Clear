@@ -1,0 +1,25 @@
+*{
+ margin: 0;
+ padding: 0;
+}
+.container{
+ /* border: 2px solid black; */
+ margin: 5px;
+ padding: 5px;
+ display: flow-root;
+}
+.card{
+  border: 1px solid red;
+  /* height: 25px; */
+  margin: 5px;
+  padding: 5px;
+  display: flow-root;
+  /* text-align: center; */
+}
+img{
+ float: left;
+}
+.container:nth-child(3){
+ background-color: skyblue;
+ clear: both;
+}
